@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: normativa-rag
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile

@@ -1,0 +1,3 @@
+{"document_id":"memo-reservas","title":"Synthetic internal memo: reserve review","text":"Synthetic memo. The actuarial team should record mortality, discount and indexation assumptions before review.","access_level":"internal"}
+{"document_id":"memo-data","title":"Synthetic internal memo: data quality","text":"Synthetic memo. A reviewer must reconcile public macroeconomic data before approving a calculation.","access_level":"internal"}
+{"document_id":"memo-escalation","title":"Synthetic internal memo: escalation","text":"Synthetic memo. Low-confidence answers require human review.","access_level":"internal"}
