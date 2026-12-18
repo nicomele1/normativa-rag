@@ -12,4 +12,6 @@ def create_server() -> object:
     server = FastMCP("normativa-rag")
     server.tool()(assistant.tools.sql_query)
     server.tool()(assistant.tools.search_regulation)
+    server.tool()(assistant.tools.get_article)
+    server.tool()(assistant.tools.reserve)
     return server
